@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jpg" alt="Banner" width="100%"/>
+  <img src="https://www.wallpaperalchemy.com/storage/wallpapers/6929/one-piece-straw-hat-crew-4k-wallpaper.jpeg" alt="Banner" width="100%"/>
 
   <h1>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mudit+Tripathi+%F0%9F%91%8B;Security+Researcher;SOC+Learner;Digital+Forensics" alt="Typing SVG"/>
@@ -165,3 +165,4 @@ goal       : A career in Security Operations
   <br><br>
   <i>“Every log tells a story; the skill is learning to read it.”</i>
 </div>
+
