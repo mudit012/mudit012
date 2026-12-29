@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00d9ff&height=220&section=header&text=MUDIT%20TRIPATHI&fontSize=55&fontColor=ffffff" alt="Banner" width="100%"/>
+  <img src="banner.jpg" alt="Banner" width="100%"/>
 
   <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mudit+Tripathi+%F0%9F%91%8B;Cybersecurity+Student;SOC+%26+Blue+Team+Learner;CTF+%26+Digital+Forensics" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mudit+Tripathi+%F0%9F%91%8B;Security+Researcher;SOC+Learner;Digital+Forensics" alt="Typing SVG"/>
   </h1>
 
   <p>
@@ -19,7 +19,7 @@
 ```yaml
 name       : Mudit Tripathi
 education  : B.Tech Computer Science @ GLA University, Mathura
-focus      : Cybersecurity · SOC · Blue Team · Digital Forensics
+focus      : Cybersecurity · SOC · Digital Forensics
 learning   : SIEM & Log Analysis · Incident Response · Network Security
 currently  : Practising labs 🧪 | Solving CTFs 🏴‍☠️ | Building projects 🚀
 goal       : A career in Security Operations
